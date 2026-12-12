@@ -1,6 +1,10 @@
+
 [package]
 name = "sysviz"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 
 [dependencies]
+sysinfo = "0.33"
+ratatui = "0.29"
+crossterm = "0.28"
