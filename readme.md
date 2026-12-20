@@ -12,7 +12,9 @@ Stats refresh every second. Input is polled every 100ms, so quitting doesn't lag
 
 ## Running it
 
-Requires Rust with Cargo (edition 2021).
+Requires Rust with Cargo (edition 2021). There are no Linux-only APIs in the code (`sysinfo`, `ratatui`, and `crossterm` all support Windows too), even though the header bar still says Linux.
+
+### Linux / macOS
 
 ```sh
 git clone https://github.com/ashwinkck/sysviz.git
@@ -26,6 +28,26 @@ Or build a release binary:
 cargo build --release
 ./target/release/sysviz
 ```
+
+### Windows
+
+Install Rust via [rustup](https://rustup.rs/) (when prompted, install the MSVC C++ build tools too). Then in PowerShell:
+
+```powershell
+git clone https://github.com/ashwinkck/sysviz.git
+cd sysviz
+cargo build --release
+.\target\release\sysviz.exe
+```
+
+If you want to run `sysviz` from anywhere without keeping the repo folder around, you can install it directly with Cargo (it puts `sysviz.exe` in `%USERPROFILE%\.cargo\bin`):
+
+```powershell
+cargo install --git https://github.com/ashwinkck/sysviz.git
+sysviz
+```
+
+(Same `cargo install --git https://github.com/ashwinkck/sysviz.git` command works on Linux and macOS too.)
 
 ## Controls
 
