@@ -12,7 +12,7 @@ Stats refresh every second. Input is polled every 100ms, so quitting doesn't lag
 
 ## Running it
 
-Requires Rust with Cargo (edition 2021). There are no Linux-only APIs in the code (`sysinfo`, `ratatui`, and `crossterm` all support Windows too), even though the header bar still says Linux.
+Requires Rust with Cargo (edition 2021). There are no Linux-only APIs in the code (`sysinfo`, `ratatui`, and `crossterm` all support Windows too).
 
 ### Linux / macOS
 
@@ -51,7 +51,7 @@ sysviz
 
 ## Controls
 
-Press `q` (lowercase) or `Esc` to quit and restore the terminal.
+Press `q`, `Q`, or `Esc` to quit and restore the terminal.
 
 ## Crates used
 
