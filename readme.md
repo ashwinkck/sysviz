@@ -2,6 +2,8 @@
 
 A small terminal system monitor in Rust. Shows live CPU usage, memory, and the top 10 processes by CPU in a `ratatui` interface.
 
+![sysviz screenshot](image.png)
+
 ## What's in it
 
 - CPU usage (global %) and core count
